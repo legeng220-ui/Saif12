@@ -1,0 +1,15 @@
+.git
+.gitignore
+__pycache__
+*.pyc
+*.pyo
+.venv
+venv
+data.sqlite3
+data.sqlite3*
+bot.lock
+apk_jobs/
+*.zip
+*.ZIP
+tools/
+.env
